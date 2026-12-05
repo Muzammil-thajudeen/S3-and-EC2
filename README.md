@@ -1,5 +1,6 @@
 # CLOUD-STORAGE-CREATION-S3-AND-LAUNCHING-AN-EC2-INSTANCE-IN-AWS-
-
+## Name :Mohamed Muzammil
+## Reg no:212225100027
 # AIM :
 To create an AWS account, set up a root user, and create an IAM user with specified permissions.
 
